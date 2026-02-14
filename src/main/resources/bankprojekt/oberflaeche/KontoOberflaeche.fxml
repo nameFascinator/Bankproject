@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns="http://javafx.com/javafx/24"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="bankprojekt.oberflaeche.KontoFXMLController"
+            stylesheets="@konto.css">
+
+    <top>
+        <Label fx:id="ueberschrift" id="ueberschrift"
+        text="Ein Konto verändern"
+        BorderPane.alignment="CENTER"/>
+
+    </top>
+
+    <center>
+        <GridPane alignment="CENTER" vgap="10">
+            <padding>
+                <Insets top="20" right="20" bottom="20" left="20"/>
+            </padding>
+
+            <Label text="Kontonummer:" styleClass="konto-label"
+                   GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+            <Label fx:id="nummer" text="-" styleClass="konto-value"
+                   GridPane.rowIndex="0" GridPane.columnIndex="1"
+                   GridPane.halignment="RIGHT"/>
+
+            <Label text="Kontostand:" styleClass="konto-label"
+                   GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+            <Label fx:id="stand" text="-" styleClass="konto-value konto-stand"
+                    GridPane.rowIndex="1" GridPane.columnIndex="1"
+                    GridPane.halignment="RIGHT"/>
+
+
+            <Label text="Gesperrt:" styleClass="konto-label"
+                   GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+            <CheckBox fx:id="gesperrt"
+                      GridPane.rowIndex="2" GridPane.columnIndex="1"
+                      GridPane.halignment="RIGHT"/>
+
+            <Label text="Adresse:" styleClass="konto-label"
+                   GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+            <TextArea fx:id="adresse"
+                      prefColumnCount="25" prefRowCount="2"
+                      disable="${gesperrt.selected}"
+                      GridPane.rowIndex="3" GridPane.columnIndex="1"
+                      GridPane.halignment="RIGHT"/>
+
+            <Label fx:id="meldung"
+                   text="Willkommen lieber Benutzer"
+                   styleClass="konto-message"
+                   GridPane.rowIndex="4" GridPane.columnIndex="0"
+                   GridPane.columnSpan="2"/>
+        </GridPane>
+    </center>
+
+    <bottom>
+        <HBox spacing="10" alignment="CENTER" BorderPane.alignment="CENTER">
+            <TextField fx:id="betrag" text="100.00" prefColumnCount="8"
+                       disable="${gesperrt.selected}"/>
+            <ChoiceBox fx:id="waehrung"/>
+
+            <Button fx:id="einzahlen" text="Einzahlen" styleClass="action-button"
+                disable="${gesperrt.selected}" onAction="#einzahlen"/>
+            <Button fx:id="abheben" text="Abheben" styleClass="action-button"
+                disable="${gesperrt.selected}" onAction="#abheben"/>
+        </HBox>
+    </bottom>
+
+</BorderPane>

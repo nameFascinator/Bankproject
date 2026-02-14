@@ -1,0 +1,21 @@
+#ueberschrift {
+    -fx-font-family: "Sans Serif";
+    -fx-font-size: 25px;
+}
+
+.konto-label, .konto-value {
+    -fx-font-family: "Sans Serif";
+    -fx-font-size: 15px;
+}
+
+.konto-message {
+    -fx-font-family: "Sans Serif";
+    -fx-font-size: 15px;
+    -fx-text-fill: red;
+}
+
+
+.action-button {
+    -fx-font-family: "Sans Serif";
+    -fx-font-size: 14px;
+}
