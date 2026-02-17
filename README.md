@@ -16,10 +16,10 @@ Java, JavaFX (FXML), MVC, Concurrency (Executors/Futures), Serialization, Stream
 - Run **`KontoStarter`** (FXML UI entry point)
 
 ## Project structure (high level)
-- `bankprojekt.basisdaten` — domain model (accounts/customers/money)
-- `bankprojekt.verwaltung` — `Bank` management layer
-- `bankprojekt.fabriken` — account factories
-- `bankprojekt.oberflaeche` — JavaFX UI (MVC + FXML)
+- `bankprojekt.basisdaten`- domain model (accounts/customers/money)
+- `bankprojekt.verwaltung` - `Bank` management layer
+- `bankprojekt.fabriken`- account factories
+- `bankprojekt.oberflaeche` - JavaFX UI (MVC + FXML)
 
 ## Screenshots
 Add images to `docs/` and link them here:
